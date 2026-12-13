@@ -9,7 +9,7 @@ dependencies = ["numpy", "scipy", "matplotlib", "manim"]
 dev = ["pytest"]
 
 [tool.setuptools]
-packages = ["core", "core.quad", "scenes"]
+packages = ["core", "core.quad", "core.msms", "core.lc", "scenes"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
